@@ -1,91 +1,68 @@
-<!--
-Hey there! 👋
+<!-- Hey there! 👋 I'm YC, and this is my GitHub Profile! -->
 
-I'm YC the engineer, and this is my GitHub Profile!
--->
-
-<h1 align="center">Hi 👋, I'm ImStudent02(YC)</h1>
-<h3 align="center">An Engineer | Learner | Creator | Helper</h3>
+<h1 align="center">Hi 👋, I'm YC (<code>ImStudent02</code>)</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40">
+  <a href="https://github.com/ImStudent02">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=540&lines=Software+Engineer+%7C+Full-Stack+%26+Desktop;AI+%26+Automation+Builder;Learner+%7C+Creator+%7C+Open-Source+Contributor" alt="Typing SVG" />
+  </a>
 </p>
 
----
-Passionate software engineer with a strong technical foundation and a growing interest in technology management and leadership. Currently focused on building innovative projects, exploring research, and contributing to open-source initiatives. Enjoy collaborating with diverse teams, solving technical and business challenges, and continuously learning new technologies. Recently, I have been actively developing management and strategic decision-making skills to bridge the gap between engineering and leadership while driving impactful solutions.
-
-- About my recent stuff: https://dreamcommunication.42web.io/
-
----
-
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-  <a href="https://github.com/ImStudent02" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
-  <a herf="https://www.linkedin.com/in/ycmayani02/"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-
-  <!-- Add more social links here -->
+  <a href="https://github.com/ImStudent02">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ycmayani02/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://dreamcommunication.42web.io/">
+    <img src="https://img.shields.io/badge/Website-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
 </p>
 
 ---
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p><br>
-<div align="center">
-  SQL | AWS | JS | NODE | REACT |GIT IT SELF| ETC
-</div>
+### 👨‍💻 About Me
+
+Passionate software engineer with a strong full-stack and desktop automation foundation, building practical open-source tools and exploring AI engineering, technology management, and strategic product leadership.
+
+- 🚀 **Latest open-source project:** [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) — LAN-ready bulk email hub with multi-sender SMTP/IMAP rotation, Excel/DOCX parsing, MX & bounce cleaning, local AI/LLM rewriting, and a standalone Windows installer.
+- 🌐 **Recent work & updates:** https://dreamcommunication.42web.io/
+- 🤝 **Open to collaborating on:** TypeScript/React web apps, Python/AI tooling, local LLM workflows, and open-source utilities.
 
 ---
 
+### 🛠️ Languages & Tech Stack
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ImStudent02&theme=radical" alt="ImStudent02's streak"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,cs,react,nodejs,express,tailwind,html,css,sqlite,aws,git,vscode&perline=7" alt="Tech Stack Icons" />
+  </a>
 </p>
+
+<p align="center">
+  <code>TypeScript</code> · <code>JavaScript</code> · <code>Python</code> · <code>C#</code> · <code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>Tailwind CSS</code> · <code>SQLite</code> · <code>AWS</code> · <code>Git</code>
+</p>
+
 ---
 
-## 🎮 Fun Games - Play & Enjoy!
+### ⭐ Featured Projects
 
-<div align="center">
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) | Local-first bulk email hub, HTML AI variant pool, MX & Gmail bounce cleaning, Windows `.exe` installer | TypeScript, React, Node.js, SQLite, C# |
+| [**LangChainTutorial**](https://github.com/ImStudent02/LangChainTutorial) | Hands-on LLM & LangChain notebooks and experiments | Python, Jupyter, LangChain |
 
-| 🎲 Dice Roll | 🎯 Guess Number | 🎪 Emoji Slots |
-|:---:|:---:|:---:|
-| Roll the dice! Pick 1-6 | Guess number 1-10 | Spin & Match! |
-| **[🎲 1]** **[🎲 2]** **[🎲 3]** | Type your guess: | **🍎 🍌 🍎** |
-| **[🎲 4]** **[🎲 5]** **[🎲 6]** | 1️⃣2️⃣3️⃣4️⃣5️⃣ | **🍌 🍌 🍌** ✨ |
-| Roll: `Random(1-6)` | 6️⃣7️⃣8️⃣9️⃣🔟 | **🍎 🎯 🍎** |
-| Win = Roll! 🎉 | Correct? 🎊 | 3 Match = Win! 🏆 |
+---
 
-</div>
+### 📊 GitHub Activity
 
-<details>
-<summary><b>📋 How to Play (Click to Expand)</b></summary>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ImStudent02&theme=radical&hide_border=true" alt="ImStudent02 GitHub Streak" />
+</p>
 
-### 🎲 Dice Roll Game
-- Click on dice 1-6
-- Try to guess which number will appear
-- Roll multiple times and see your luck!
-
-### 🎯 Number Guessing Game  
-- I'm thinking of a number 1-10
-- Pick a number from the list
-- "Higher", "Lower", or "Correct!" 🎊
-
-### 🎪 Emoji Slots Game
-- Spin the emoji slots!
-- Match all 3 emojis = WIN! 🏆
-- Available: 🍎🍌🍒🎯🔥⭐
-
-</details>
-
-<br>
 ---
 
 <p align="center">
-  <b>Always Be Awasome!💥</b>
+  <b>Always Be Awesome! 💥</b>
 </p>
