@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ImStudent02">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=540&lines=Software+Engineer+%7C+Full-Stack+%26+Desktop;AI+%26+Automation+Builder;Learner+%7C+Creator+%7C+Open-Source+Contributor" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=580&lines=Backend+Strategist+%26+Systems+Engineer;Business+Strategist+%7C+Tech+Consultant;Pricing+%26+Revenue+Optimizer;AI+%26+Automation+Builder" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,24 +24,25 @@
 
 ### 👨‍💻 About Me
 
-Passionate software engineer with a strong full-stack and desktop automation foundation, building practical open-source tools and exploring AI engineering, technology management, and strategic product leadership.
+**Backend Strategist**, **Business Consultant**, and **Pricing Optimizer** with a strong systems foundation and a growing focus on **technology management and strategic leadership**. I bridge scalable backend architecture with commercial unit economics, pricing strategy, and real-world product execution.
 
-- 🚀 **Latest open-source project:** [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) — LAN-ready bulk email hub with multi-sender SMTP/IMAP rotation, Excel/DOCX parsing, MX & bounce cleaning, local AI/LLM rewriting, and a standalone Windows installer.
-- 🌐 **Recent work & updates:** https://dreamcommunication.42web.io/
-- 🤝 **Open to collaborating on:** TypeScript/React web apps, Python/AI tooling, local LLM workflows, and open-source utilities.
+- 🧠 **Focus Areas:** Backend Architecture · APIs & Data Pipelines · Pricing Strategy & Optimization · Business & Tech Consulting · AI Workflows
+- 🚀 **Latest open-source project:** [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) — Self-hosted, LAN-ready bulk email engine with multi-sender SMTP/IMAP rotation, Excel/DOCX parsing, MX & bounce cleaning, local LLM rewriting, and a standalone Windows installer.
+- 🌐 **Recent work & consulting:** https://dreamcommunication.42web.io/
+- 🤝 **Open to collaborating on:** Backend systems, SaaS pricing/monetization architecture, automation pipelines, and strategic engineering initiatives.
 
 ---
 
-### 🛠️ Languages & Tech Stack
+### 🛠️ Core Stack & Tools
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,cs,react,nodejs,express,tailwind,html,css,sqlite,aws,git,vscode&perline=7" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,cs,nodejs,express,sqlite,aws,git,vscode&perline=5" alt="Backend Stack Icons" />
   </a>
 </p>
 
 <p align="center">
-  <code>TypeScript</code> · <code>JavaScript</code> · <code>Python</code> · <code>C#</code> · <code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>Tailwind CSS</code> · <code>SQLite</code> · <code>AWS</code> · <code>Git</code>
+  <code>Backend Strategy</code> · <code>Node.js</code> · <code>TypeScript</code> · <code>Python</code> · <code>Express</code> · <code>SQL / SQLite</code> · <code>C#</code> · <code>AWS</code> · <code>Git</code> · <code>Pricing &amp; Business Strategy</code>
 </p>
 
 ---
@@ -50,8 +51,8 @@ Passionate software engineer with a strong full-stack and desktop automation fou
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) | Local-first bulk email hub, HTML AI variant pool, MX & Gmail bounce cleaning, Windows `.exe` installer | TypeScript, React, Node.js, SQLite, C# |
-| [**LangChainTutorial**](https://github.com/ImStudent02/LangChainTutorial) | Hands-on LLM & LangChain notebooks and experiments | Python, Jupyter, LangChain |
+| [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) | Local-first bulk email engine, HTML AI variant pool, MX & Gmail bounce cleaning, Windows `.exe` installer | TypeScript, Node.js, SQLite, C# |
+| [**LangChainTutorial**](https://github.com/ImStudent02/LangChainTutorial) | Hands-on LLM & LangChain workflows and experiments | Python, Jupyter, LangChain |
 
 ---
 
