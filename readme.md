@@ -24,12 +24,12 @@
 
 ### 👨‍💻 About Me
 
-**Backend Strategist**, **Business Consultant**, and **Pricing Optimizer** with a strong systems foundation and a growing focus on **technology management and strategic leadership**. I bridge scalable backend architecture with commercial unit economics, pricing strategy, and real-world product execution.
+**Backend Strategist**, **Business Consultant**, and **Pricing Optimizer** with a strong systems foundation and a growing focus on **technology management and strategic leadership**. I bridge scalable backend architecture with commercial unit economics, pricing strategy, and automation-driven execution.
 
-- 🧠 **Focus Areas:** Backend Architecture · APIs & Data Pipelines · Pricing Strategy & Optimization · Business & Tech Consulting · AI Workflows
-- 🚀 **Latest open-source project:** [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) — Self-hosted, LAN-ready bulk email engine with multi-sender SMTP/IMAP rotation, Excel/DOCX parsing, MX & bounce cleaning, local LLM rewriting, and a standalone Windows installer.
+- 🧠 **Focus Areas:** Backend Architecture · APIs & Automation · Pricing Strategy & Optimization · Business & Tech Consulting · AI Workflows
+- 🚀 **Flagship Open-Source Work:** [**BulkMail Studio (`bulk-mail`)**](https://github.com/ImStudent02/bulk-mail) & [**`bunny-auto-caller`**](https://github.com/ImStudent02/bunny-auto-caller)
 - 🌐 **Recent work & consulting:** https://dreamcommunication.42web.io/
-- 🤝 **Open to collaborating on:** Backend systems, SaaS pricing/monetization architecture, automation pipelines, and strategic engineering initiatives.
+- 🤝 **Open to collaborating on:** Backend systems, SaaS pricing/monetization architecture, outreach/calling automation, and strategic tech initiatives.
 
 ---
 
@@ -47,12 +47,16 @@
 
 ---
 
-### ⭐ Featured Projects
+### ⭐ Featured Public Projects
 
-| Project | Highlights | Stack |
+| Project | Highlights | Stack / License |
 | :--- | :--- | :--- |
-| [**BulkMail Studio**](https://github.com/ImStudent02/bulk-mail) | Local-first bulk email engine, HTML AI variant pool, MX & Gmail bounce cleaning, Windows `.exe` installer | TypeScript, Node.js, SQLite, C# |
-| [**LangChainTutorial**](https://github.com/ImStudent02/LangChainTutorial) | Hands-on LLM & LangChain workflows and experiments | Python, Jupyter, LangChain |
+| [**`bulk-mail`**](https://github.com/ImStudent02/bulk-mail) | Automated local-first bulk email solution with HTML AI variant pool, MX & Gmail bounce cleaning, and Windows `.exe` installer | TypeScript · MIT |
+| [**`project`**](https://github.com/ImStudent02/project) | Python project (★ 3) | Python |
+| [**`bunny-auto-caller`**](https://github.com/ImStudent02/bunny-auto-caller) | Open-source automated calling platform | Python · MIT |
+| [**`FrameForge`**](https://github.com/ImStudent02/FrameForge) | Create 1-frame video combining image and audio | Open Source |
+| [**`TOR-OnionBalance-A2Z`**](https://github.com/ImStudent02/TOR-OnionBalance-A2Z) | Step-by-step beginner guide to Tor OnionBalance architecture | Tutorial / Docs |
+| [**`Project-OOA`**](https://github.com/ImStudent02/Project-OOA) | Diploma project work | CSS · MIT |
 
 ---
 
